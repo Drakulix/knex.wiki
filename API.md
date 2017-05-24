@@ -33,6 +33,15 @@ Documentation of the API
   **format:** [json](/url) \
   **statuscode**: 200 \
   **onError:** 404 
+
+- #### @app.route('/api/projects/add', methods=['PUT'])
+  **description:** adds a project  \
+  **gets:** jsonmanifest \
+  **returns:** - \
+  **Content-Type:** Application/JSON \
+  **format:** [json](/url) \
+  **statuscode**: 200 \
+  **onError:** 404 
     
 - #### @app.route('/api/projects/<uuid:project_id>', methods=['DELETE'])
   **description:** deletes a project specified by project_id \
