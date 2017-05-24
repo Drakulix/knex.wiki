@@ -7,6 +7,6 @@ To keep the coding style consistent, following coding conventions will be used t
 
 ### Python
 For Python we're using [PEP 8](https://www.python.org/dev/peps/pep-0008/) with increased line limit to 100 characters. 
-
+We code in Python3.
 
 ### Javascript/JSX
