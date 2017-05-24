@@ -10,6 +10,17 @@ For Python we're using [PEP 8](https://www.python.org/dev/peps/pep-0008/) with i
 We code in __Python3__.
 
 #### Docstrings
-We're using [Google Style Python Docstrings](http://google.github.io/styleguide/pyguide.html?showone=Comments#Comments) together with [PEP 257 - Docstring Conventions](https://www.python.org/dev/peps/pep-0257/). If there are discrepancies between them, use Google's style guide.
+We're using [Google Style Python Docstrings](http://google.github.io/styleguide/pyguide.html?showone=Comments#Comments) with additions from [PEP 257](https://www.python.org/dev/peps/pep-0257/), which will be described in the following:
+
+##### PEP 257 Additions:
+
+The docstring is a phrase ending in a period. It prescribes the function or method's effect as a command ("Do this", "Return that"), not as a description; e.g. don't write "Returns the pathname ...".
+
+The one-line docstring should NOT be a "signature" reiterating the function/method parameters (which can be obtained by introspection). Don't do:
+
+```python
+def function(a, b):
+    """function(a, b) -> list"""
+```
 
 ### Javascript/JSX
