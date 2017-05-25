@@ -63,20 +63,14 @@ query = {
     "bool": {
       "should": [
         {
-          "wildcard": {
-            "text": "c*l"
-          }
-        },
-        {
-          "wildcard": {
-            "tags": {
-              "value": "P*",
-              "boost": "0.1"
-            }
+          "query_string": {
+            "query": "great project",
+            "fields": [
+              "description","title","tags"
+            ]
           }
         }
-      ],
-      "minimum_should_match": "1"
+      ]
     }
   }
 }
