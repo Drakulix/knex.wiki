@@ -32,11 +32,15 @@ Visit https://www.docker.com/products/docker-toolbox, download the installer and
 
 After installing Docker Toolbox, you have to change the default VM to accomodate for Elasticsearch RAM requirements.
 In order to do so we first remove the default VM:
+
 `docker-machine rm default`
+
 Afterwards create a new default VM (with 2gb ram, 2 cpus and 10gb disk space):
-docker-machine create -d virtualbox --virtualbox-memory=2048 --virtualbox-cpu-count=2 --virtualbox-disk-size=10000 default
+
+`docker-machine create -d virtualbox --virtualbox-memory=2048 --virtualbox-cpu-count=2 --virtualbox-disk-size=10000 default`
 
 It might get stuck trying to connect to the IP, in that case CTRL + C the process, use:
+
 `docker-machine env default`
 
 Execute the commands (export ...) one after another. Docker should be able to connect to the new VM now.
