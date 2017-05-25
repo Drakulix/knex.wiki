@@ -11,6 +11,7 @@ Execute the comments in the correct order. If everything went well, `docker -v` 
 Next step is to install docker-compose (which requires docker-ce):
 
 `sudo curl -o /usr/bin/docker-compose -L "https://github.com/docker/compose/releases/download/1.13.0/docker-compose-$(uname -s)-$(uname -m)"`
+
 `sudo chmod +x /usr/bin/docker-compose`
 
 The command `docker-compose -v` should output `docker-compose version 1.13.0, build ...`
