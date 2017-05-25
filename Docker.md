@@ -43,7 +43,7 @@ Execute the commands (export ...) one after another. Docker should be able to co
 
 # Usage:
 
-The usage is the same for Ubuntu and Windows, Windows however requires docker engine to start up before you can use it. This should be in your autostart, otherwise you can use Cortana to find `Docker for Windows` and start it.
+The usage is the same for Ubuntu and Windows, Windows however requires docker engine to start up before you can use it. This should be in your autostart, otherwise you can use Cortana to find `Docker for Windows` or `Docker Toolbox` and start it. In the case of Docker Toolbox, use the quickstart shortcut to open the mingw64 terminal (instead of cmd).
 
 Navigate to the top folder of your repository directory of knex in cmd/terminal.
 If you did not download it yet, use git and pull from master.
