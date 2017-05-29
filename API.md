@@ -34,14 +34,14 @@ Documentation of the API
   **statuscode**: 200 \
   **onError:** 404 
 
-- #### @app.route('/api/projects/add', methods=['PUT'])
+- #### @app.route('/api/projects', methods=['POST'])
   **description:** adds a project  \
   **gets:** jsonmanifest \
   **returns:** - \
   **Content-Type:** Application/JSON \
   **format:** [json](/url) \
   **statuscode**: 200 \
-  **onError:** 404 
+  **onError:** 400 and return list of validation errors if those exist
     
 - #### @app.route('/api/projects/<uuid:project_id>', methods=['DELETE'])
   **description:** deletes a project specified by project_id \
