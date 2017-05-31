@@ -1,4 +1,4 @@
-1. **Type** of the branch.
+### 1. **Type** of the branch.
 
 Choices:
 
@@ -7,9 +7,11 @@ Choices:
 * `bug` - Bug fix or experiment.
 * `junk` - Throwaway branch created to experiment.
 
-2. **short name** (max. 3 words) which describe what this branch is about.
+### 2. **short name** (max. 3 words) which describe what this branch is about.
 
-(3. **issue number**)
+### (3. **issue number**)
 `iss14` - Reference number of the issue the branch addresses.
+
+### Example:
 
 `feature/TopBar/iss14`
