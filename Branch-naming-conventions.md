@@ -8,7 +8,7 @@ Choices:
 * `junk` - Throwaway branch created to experiment.
 
 ### 2. **short name** (max. 3 words) which describe what this branch is about.
-
+like `TopBar`
 ### (3. **issue number**)
 `iss14` - Reference number of the issue the branch addresses.
 
