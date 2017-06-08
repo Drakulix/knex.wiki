@@ -78,17 +78,17 @@ query = {
 ***
 > 
 
-- #### @app.route('/api/projects/search/tag/<int:offset>/<int:count>/?q=query', methods=['GET'])
+- #### @app.route('/api/projects/search/tag/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
-  **description:** gets the offset and number of results in order to realize pagination and a tag string and returns a JSON array with projects containing the same or similar tags
+  **description:** gets the offset and number of results in order to realize pagination and a tag string and returns a JSON array with projects containing the same or similar tags. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title.
 
-- #### @app.route('/api/projects/search/simple/<int:offset>/<int:count>/?q=query', methods=['GET'])
+- #### @app.route('/api/projects/search/simple/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
-  **description:** gets a search string returns a JSON array with projects containing relating results
+  **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title.
 
 - #### @app.route('/api/projects/search/suggest?q=query', methods=['GET'])
   **methods:** GET \
