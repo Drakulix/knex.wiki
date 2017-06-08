@@ -88,17 +88,17 @@ query = {
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
-  **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title.
+  **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title. Uses elasticsearch "multi_match".
 
 - #### @app.route('/api/projects/search/advanced/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
-  **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title.
+  **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title. Uses elastic search "query_string".
 
 
 - #### @app.route('/api/projects/search/suggest?q=query', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
-  **description:** gets a search string returns a JSON array with suggestions for the search, results are limited to 10
+  **description:** gets a search string returns a JSON array with suggestions for the search, results are limited to 10. Uses elasticsearch "phraseSuggestion".
