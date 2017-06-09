@@ -36,8 +36,8 @@ Documentation of the API
 
 - #### @app.route('/api/projects', methods=['POST'])
   **description:** adds a project  \
-  **gets:** jsonmanifest \
-  **returns:** - \
+  **gets:** jsonmanifest or .json file(s) \
+  **returns:** list of files or manifests (un-)successfully stored/indexed \
   **Content-Type:** Application/JSON \
   **format:** [json](/url) \
   **statuscode**: 200 \
