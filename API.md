@@ -78,19 +78,19 @@ query = {
 ***
 > 
 
-- #### @app.route('/api/projects/search/tag/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
+- #### @app.route('/api/projects/search/tag/?q=query&order=field&sort=asc|desc&offset=int&count=int', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
   **description:** gets the offset and number of results in order to realize pagination and a tag string and returns a JSON array with projects containing the same or similar tags. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title.
 
-- #### @app.route('/api/projects/search/simple/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
+- #### @app.route('/api/projects/search/simple/?q=query&order=field&sort=asc|desc&offset=int&count=int', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
   **description:** gets a search string returns a JSON array with projects containing relating results. If "order" and "sort" are set, the results will be in order instead of in order of relevance. The order variable can be any property of the projects, for example title. Uses elasticsearch "multi_match".
 
-- #### @app.route('/api/projects/search/advanced/<int:offset>/<int:count>/?q=query&order=field&sort=asc|desc', methods=['GET'])
+- #### @app.route('/api/projects/search/advanced/?q=query&order=field&sort=asc|desc&offset=int&count=int', methods=['GET'])
   **methods:** GET \
   **Input:** String \
   **Output:** JSON/Array \
