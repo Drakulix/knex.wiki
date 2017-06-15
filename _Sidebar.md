@@ -1,6 +1,6 @@
 [Home](wiki)
 - API
-   - [Projects](API_Projects) 
+   - [Projects](./API_Projects) 
    - [Users](API_Users)
    - [GitHub-Rest-API-V3](GitHub-Rest-API-V3)
 - Conventions:
