@@ -65,7 +65,7 @@ statuscode: 200
 onError: 404
 
 
-@app.route('/api/users/login', methods=['POST'])
+## @app.route('/api/users/login', methods=['POST'])
 
 description: Login user
 
