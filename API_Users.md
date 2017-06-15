@@ -45,7 +45,7 @@ Content-Type: Application/JSON
 
 statuscode: 200
 
-onError: 500
+onError: 404
 
 
 
