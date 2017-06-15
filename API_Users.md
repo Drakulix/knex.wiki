@@ -63,3 +63,24 @@ Content-Type: Application/JSON
 statuscode: 200
 
 onError: 404
+
+
+@app.route('/api/users/login', methods=['POST'])
+
+description: Login user
+
+Content-Type: application/x-www-form-urlencoded
+
+Fields:
+
+    Key: email    
+    Key: password
+
+statuscode: 200
+
+onError: 500
+
+
+## @app.route('/api/users/logout')
+
+statuscode: 200
