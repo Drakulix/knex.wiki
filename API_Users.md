@@ -14,7 +14,7 @@
 There are two values ​​for role: 
 * "admin"
 * "user"
-## @app.route('/api/users', methods=['PUT'])
+## @app.route('/api/users', methods=['POST'])
 
 description: Creates a new user
 
