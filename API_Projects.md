@@ -45,14 +45,14 @@ Documentation of the API
     
 - #### @app.route('/api/projects/<uuid:project_id>', methods=['DELETE'])
   **description:** deletes a project specified by project_id \
-  **gets:** a valid project id
+  **gets:** a valid project id \
   **returns:** . \
   **statuscode** 200 \
   **onError:** 401
 
 - #### @app.route('/api/projects/<uuid:project_id>/comment', methods=['POST'])
   **description:** Adds new comment to project by project_id \
-  **gets:** a valid project id, comment message
+  **gets:** a valid project id, comment message \
   **returns:** . \
   **Content-Type:** text/plain \
   **format:** String \
@@ -61,14 +61,14 @@ Documentation of the API
 
 - #### @app.route('/api/projects/<uuid:project_id>/comment', methods=['DELETE'])
   **description:** deletes all comments of one project by project_id \
-  **gets:** a valid project id
+  **gets:** a valid project id \
   **returns:** . \
   **statuscode** 200 \
   **onError:** 400, 404
 
 - #### @app.route('/api/projects/<uuid:project_id>/comment/<uuid:comment_id>', methods=['PUT'])
   **description:** updates edited comment by project_id and comment_id \
-  **gets:** a valid project id, a valid comment_id, comment message
+  **gets:** a valid project id, a valid comment_id, comment message \
   **returns:** . \
   **Content-Type:** text/plain \
   **format:** String \
@@ -77,7 +77,7 @@ Documentation of the API
 
 - #### @app.route('/api/projects/<uuid:project_id>/comment/<uuid:comment_id>', methods=['DELETE'])
   **description:** deletes a comment specified by project_id and comment_id \
-  **gets:** a valid project id, a valid comment id
+  **gets:** a valid project id, a valid comment id \
   **returns:** . \
   **statuscode** 200 \
   **onError:** 400, 404
