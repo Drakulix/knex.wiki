@@ -8,7 +8,7 @@ Documentation of the API
   maybe display some kind of usage text for how to use the api
 
 - #### @app.route('/api/projects', methods=['GET'])
-  **description:** gets all projects manifests in a json file
+  **description:** gets all projects manifests in a json file \
   **gets:** only GET request \
   **returns:** all Projects in the Database \
   **statuscode:** 200 \
