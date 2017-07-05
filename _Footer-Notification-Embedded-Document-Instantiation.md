@@ -1,11 +1,11 @@
-`class Notification(EmbeddedDocument):
-    notification_id = ObjectIdField(default=ObjectId)
-    title = DB.StringField(max_length=255)
-    description = DB.StringField(max_length=255)
-    link = DB.URLField()
+ `class Notification(EmbeddedDocument):`
+    `notification_id = ObjectIdField(default=ObjectId)`
+    `title = DB.StringField(max_length=255)`
+    `description = DB.StringField(max_length=255)`
+    `link = DB.URLField()`
 
 
-`
+ 
 
 
 To make an instance of Notification:
