@@ -1,3 +1,5 @@
+<h1>Knex Manual</h1>
+
 Here you will find the manual to use knex properly with all the features that are implemented.
 
 The main functionality is:
