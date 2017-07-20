@@ -1,5 +1,5 @@
 [Home](wiki)
-- [Knex Manual](Manual_Overview)
+- [Knex Manual](Knex_Manual)
    - [Register User](Register_User)
    - [Search](Search)
    - [Project Creation](Project_Creation)
