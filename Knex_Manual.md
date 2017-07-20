@@ -2,7 +2,11 @@ Here you will find the manual to use knex properly with all the features that ar
 
 The main functionality is:
 
-* [Register User](Register_User)
-* [Upload Projects](Project_Creation)
+* [Manage Projects](Project_Creation)
 * [Search for Projects](Search)
+
+It's also possible to:
+* [Manage User](User_Creation)
+* [Bookmark Projects](Search)
+* [Edit Profile](Edit_Profile)
 
