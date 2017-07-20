@@ -4,6 +4,6 @@ The purpose of knex is to have a libery of projects done by many researchers whi
 
 Here you will find the manual to use knex properly with all the features that are implemented.
 
-* [Register User](Manual_NewUser)
+* [Register User](Register User)
 * [Upload Projects](Manual_CreateProject)
 * [Search for Projects](Manual_Search)
