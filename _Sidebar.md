@@ -3,7 +3,6 @@
    - [Manage User](Register_User)
    - [Search](Search)
    - [Manage Projects](Project_Creation)
-   - [Features](Features)
 - API
    - [Projects](./API_Projects) 
    - [Users](API_Users)
