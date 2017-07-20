@@ -6,7 +6,9 @@ The main functionality is:
 * [Search for Projects](Search)
 
 It's also possible to:
-* [Manage User](User_Creation)
-* [Bookmark Projects](Search)
-* [Edit Profile](Edit_Profile)
+* [Manage Users](User_Creation)
+* Bookmark Projects (see [Search](Search))
+* Save Search Queries (see [Search](Search))
+
+
 
