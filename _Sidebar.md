@@ -1,4 +1,9 @@
 [Home](wiki)
+- Knex Manual
+   - [Overview](Manual_Overview)
+   - [Search](Manual_Search)
+   - [Project Creation](Manual_CreateProject)
+   - [Features](Manual_Features)
 - API
    - [Projects](./API_Projects) 
    - [Users](API_Users)
