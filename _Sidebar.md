@@ -2,7 +2,7 @@
 - [Knex Manual](Knex_Manual)
    - [Register User](Register_User)
    - [Search](Search)
-   - [Project Creation](Project_Creation)
+   - [Manage Projects](Project_Creation)
    - [Features](Features)
 - API
    - [Projects](./API_Projects) 
