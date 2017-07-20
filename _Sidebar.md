@@ -1,6 +1,6 @@
 [Home](wiki)
-- Knex Manual
-   - [Overview](Manual_Overview)
+- [Knex Manual](Manual_Overview)
+   - [Register User](Manual_RegisterUser)
    - [Search](Manual_Search)
    - [Project Creation](Manual_CreateProject)
    - [Features](Manual_Features)
