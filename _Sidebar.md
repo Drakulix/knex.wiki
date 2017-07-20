@@ -1,9 +1,9 @@
 [Home](wiki)
 - [Knex Manual](Manual_Overview)
-   - [Register User](Register User)
-   - [Search](Manual_Search)
-   - [Project Creation](Manual_CreateProject)
-   - [Features](Manual_Features)
+   - [Register User](Register_User)
+   - [Search](Search)
+   - [Project Creation](Project_Creation)
+   - [Features](Features)
 - API
    - [Projects](./API_Projects) 
    - [Users](API_Users)
