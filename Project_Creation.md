@@ -1,4 +1,4 @@
-<b>Manage Projects</b>
+<h1>Manage Projects</h1>
 
 **Create Projects**
 
