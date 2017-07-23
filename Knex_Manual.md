@@ -8,7 +8,7 @@ The main functionality is:
 * [Search for Projects](Search)
 
 It's also possible to:
-* [Manage Users](User_Creation)
+* [Manage Users](User_management)
 * Bookmark Projects (see [Search](Search))
 * Save Search Queries (see [Search](Search))
 
