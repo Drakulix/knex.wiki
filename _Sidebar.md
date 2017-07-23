@@ -1,8 +1,7 @@
 [Home](wiki)
 - [Knex Manual](Knex_Manual)
-   - [Manage User](Register_User)
-   - [Search](Search)
-   - [Manage Projects](Project_Creation)
+   - [User Management](User_management)
+   - [How can users navigate through **knex**?](Users_functionalities)
 - API
    - [Projects](./API_Projects) 
    - [Users](API_Users)
