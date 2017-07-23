@@ -5,7 +5,7 @@ Here you will find the manual for using **knex** properly with all the features 
 Index:
 
 * [User Management](User_management)
-* [How can users navigate through **knex**](Users_functionalities)
+* [How can users navigate through **knex**?](Users_functionalities)
 
 
 
